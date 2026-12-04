@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1796349871,
+          "version": "0.24.0",
+          "publishTimestamp": 1796354234,
           "source": {
             "type": "git",
             "url": "https://github.com/waowoo/dsh-edu-workbench",
-            "commit": "b4c088fd4a0e5a2e6c01bc35fcafc8b7f7b67a7f"
+            "commit": "e5e5807cdaeb1e30792420238ef14e8941152f58"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.3.0-0"
