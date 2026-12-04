@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="教学工作台">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#eef2ff"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="13.5" fill="none" stroke="#c7d2fe" stroke-width="1"/>
+  <path d="M14 20.5c6-2.4 12-2.4 18 0 6-2.4 12-2.4 18 0v25c-6-2.4-12-2.4-18 0-6-2.4-12-2.4-18 0z" fill="#ffffff" stroke="#4f46e5" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M32 20.5v25" stroke="#4f46e5" stroke-width="2.2"/>
+  <path d="M18.5 28h9M18.5 34h9M36.5 28h9M36.5 34h9" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="13" r="3.2" fill="#4f46e5"/>
+  <path d="M32 16.2v3.1" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/>
+</svg>

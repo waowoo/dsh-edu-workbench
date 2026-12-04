@@ -1,0 +1,32 @@
+/**
+ * 构建 client.js = 面板 UI
+ * 用法: node build.mjs
+ * 构建后做一次语法校验：浏览器端脚本的语法错误在 node --check 下就能暴露，
+ * 避免坏包被装进运行时后只在页面里报 "missing ) after argument list"。
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+const root = dirname(fileURLToPath(import.meta.url));
+const ui = readFileSync(join(root, 'src', 'ui', 'ui-panel.js'), 'utf8');
+
+if (!ui.includes('window.__ModuleLoader__.load')) {
+  throw new Error('src/ui/ui-panel.js 缺少 __ModuleLoader__ 入口');
+}
+if (!ui.includes("id: 'dsh-edu-workbench'")) {
+  throw new Error("src/ui/ui-panel.js 的模块 id 必须是 dsh-edu-workbench（完整包名）");
+}
+
+const out = join(root, 'client.js');
+writeFileSync(out, ui, 'utf8');
+
+try {
+  execFileSync(process.execPath, ['--check', out], { stdio: 'pipe' });
+} catch (e) {
+  const detail = String((e && (e.stderr || e.message)) || e);
+  throw new Error('client.js 语法校验失败（构建产物不可用）：\n' + detail);
+}
+
+console.log(`built: client.js (${(ui.length / 1024).toFixed(1)} KB) — syntax ok`);

@@ -1,0 +1,6 @@
+# dsh-edu-workbench —— 独立插件的组合包补丁层
+# insert 追加一行；name 必须与 npm 包名一致（dsh 用它解析入口）。
+- insert:
+    - id: edu-workbench
+      name: dsh-edu-workbench
+      config: {}

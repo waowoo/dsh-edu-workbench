@@ -1,0 +1,80 @@
+{
+  "name": "dsh-edu-workbench",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "教学工作台：DeepSeek Harness 独立插件。教师侧栏入口，班级库（SQLite）、今日看板、备课 / 命题 / 学情一键交给 AI，内置 10 个教学技能。对话界面保持 DSH 原生。",
+  "license": "MIT",
+  "author": {
+    "name": "waowoo",
+    "url": "https://github.com/waowoo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waowoo/dsh-edu-workbench.git"
+  },
+  "homepage": "https://github.com/waowoo/dsh-edu-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/waowoo/dsh-edu-workbench/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "education",
+    "teaching",
+    "workbench",
+    "classroom"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "skills-provider.js",
+    "cordis.patch.yml",
+    "skills",
+    "src/ui",
+    "icon.svg",
+    "LICENSE",
+    "LICENSE-docs",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs",
+    "prepack": "node build.mjs && node verify.mjs"
+  }
+}

@@ -1,0 +1,41 @@
+# 文档与技能内容许可说明
+
+本仓库把「代码」与「内容」分开授权，口径与 [dsh-fde](https://github.com/NeoJubao/dsh-fde) 一致。
+
+## 代码 — MIT
+
+`index.js`、`client.js`、`skills-provider.js`、`src/**`、`build.mjs`、`verify.mjs`、`cordis.patch.yml`、`package.json`、`icon.svg` 适用 **MIT License**，见 [LICENSE](LICENSE)。
+
+## 原创文档与技能 — CC BY 4.0
+
+`README.md`、`CHANGELOG.md`、`docs/**` 以及以下 6 个原创技能正文适用 **CC BY 4.0**（署名即可自由使用与改编）：
+
+- `skills/lesson-design/`
+- `skills/exam-questions/`
+- `skills/learning-analysis/`
+- `skills/task-templates/`
+- `skills/leave-templates/`
+- `skills/exit-ticket-templates/`
+
+## 改编技能 — Apache-2.0（edulab）
+
+以下 4 个课堂素材技能由 **edulab** 项目的技能改编而来，上游以 **Apache License 2.0** 发布：
+
+- `skills/edu-solid-geometry/`（立体几何 3D 演示页）
+- `skills/edu-analytic-geometry/`（圆锥曲线交互页）
+- `skills/edu-chem-reaction/`（化学反应微观动画）
+- `skills/edu-math-book/`（互动习题册页）
+
+改编内容：加入「本环境适配（DeepSeek Harness / 教学工作台）」段，调整产物目录与依赖说明，修正技能目录定位路径，移除与个人开发环境绑定的绝对路径；技能的 `lib/`（sympy kernel）、`scripts/`、`template/`、`references/`、`examples/` 保持上游实现。
+
+再分发时请：
+
+1. 保留 Apache-2.0 的许可与署名要求；
+2. 注明本仓库对上游文件做了修改（见各技能内「本环境适配」段）；
+3. 查阅上游项目获取完整的 LICENSE 与 NOTICE 原文——本仓库不主张对上游内容的所有权，也不替代上游的许可文本。
+
+上游许可全文见 <https://www.apache.org/licenses/LICENSE-2.0>。
+
+## 第三方运行时依赖
+
+技能脚本在运行时需要 `python3` 与 `sympy`（由 DSH 的 primary-runtime 提供），以及 HTML 模板里通过 CDN 引用的 MathJax / Three.js / KaTeX。这些是运行环境的外部组件，许可各归其所有者，不随本仓库重新授权。
