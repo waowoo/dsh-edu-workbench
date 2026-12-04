@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Teaching plugins",
+    "zh": "教学插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins for teachers",
+    "zh": "面向教师的 DeepSeek Harness 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-edu-workbench",
+      "title": {
+        "en": "Teaching Workbench",
+        "zh": "教学工作台"
+      },
+      "description": {
+        "en": "A teacher sidebar workbench: class roster, today dashboard, lesson planning, exam questions, learning analysis and classroom materials, with 10 bundled teaching skills.",
+        "zh": "教师侧栏工作台：班级库、今日看板、备课 / 命题 / 学情与课堂素材，内置 10 个教学技能。"
+      },
+      "icon": "https://raw.githubusercontent.com/waowoo/dsh-edu-workbench/main/icon.svg",
+      "author": "waowoo",
+      "homepage": "https://github.com/waowoo/dsh-edu-workbench#readme",
+      "repository": {
+        "url": "https://github.com/waowoo/dsh-edu-workbench"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796349871,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/waowoo/dsh-edu-workbench",
+            "commit": "b4c088fd4a0e5a2e6c01bc35fcafc8b7f7b67a7f"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
