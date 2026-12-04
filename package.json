@@ -1,6 +1,6 @@
 {
   "name": "dsh-edu-workbench",
-  "version": "0.1.0",
+  "version": "0.24.0",
   "type": "module",
   "description": "教学工作台：DeepSeek Harness 独立插件。教师侧栏入口，班级库（SQLite）、今日看板、备课 / 命题 / 学情一键交给 AI，内置 10 个教学技能。对话界面保持 DSH 原生。",
   "license": "MIT",

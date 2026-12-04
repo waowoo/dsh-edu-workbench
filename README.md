@@ -1,6 +1,6 @@
 # 教学工作台（dsh-edu-workbench）
 
-> **版本 v0.1.0** ｜ DSH `>=0.2.0-rc.2 <0.3.0-0`（已在桌面端 `0.2.3-alpha.2` 实测）｜ Node 20+ ｜ 零运行时依赖 ｜ 代码 MIT
+> **版本 v0.24.0** ｜ DSH `>=0.2.0-rc.2 <0.3.0-0`（已在桌面端 `0.2.3-alpha.2` 实测）｜ Node 20+ ｜ 零运行时依赖 ｜ 代码 MIT
 
 DeepSeek Harness **独立插件**：教师侧栏入口，承载教育垂直定制功能。**对话界面保持 DSH 原生**，本插件不侵入聊天视图，只在侧栏增加「教学工作台」面板。10 个教学技能与 4 类课堂素材脚本随包发布，装一个包即可用，不需要再装单独的技能包或授权插件。
 
@@ -8,7 +8,7 @@ DeepSeek Harness **独立插件**：教师侧栏入口，承载教育垂直定�
 
 **安装、版本升级见下方「安装与更新」**；推荐用插件索引，用户可在 DSH「发现」页自行看到并升级新版本。
 
-## 能力（v0.1.0）
+## 能力（v0.24.0）
 
 | 层 | 内容 |
 | --- | --- |
@@ -164,7 +164,7 @@ AI 调 `edu_leave_register`，落库规则：
 
 ```bash
 # 指定版本（tag）
-dsh plugin --profile web add git+https://github.com/waowoo/dsh-edu-workbench.git#v0.1.0
+dsh plugin --profile web add git+https://github.com/waowoo/dsh-edu-workbench.git#v0.24.0
 
 # 或克隆后按本地目录安装
 git clone https://github.com/waowoo/dsh-edu-workbench.git
@@ -176,8 +176,8 @@ dsh plugin --profile web add ./dsh-edu-workbench
 ### 方式三：Release 压缩包 / 本地打包
 
 ```bash
-npm pack ./dsh-edu-workbench        # → dsh-edu-workbench-0.1.0.tgz
-dsh plugin --profile web add ./dsh-edu-workbench-0.1.0.tgz
+npm pack ./dsh-edu-workbench        # → dsh-edu-workbench-0.24.0.tgz
+dsh plugin --profile web add ./dsh-edu-workbench-0.24.0.tgz
 ```
 
 每个 GitHub Release 也会附上对应版本的 `.tgz`，下载后按上面的 `add` 安装即可。

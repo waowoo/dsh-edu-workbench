@@ -25,7 +25,7 @@ const inject = ['tools', 'systemPrompt'];
 /** 版本号以 package.json 为唯一真源，避免发版时多处手工同步。 */
 const PKG_VERSION = (() => {
   try { return createRequire(import.meta.url)('./package.json').version; }
-  catch { return '0.1.0'; }
+  catch { return '0.24.0'; }
 })();
 
 const text = (t) => [{ type: 'text', text: t }];

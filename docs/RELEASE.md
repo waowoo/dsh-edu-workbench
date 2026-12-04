@@ -37,7 +37,7 @@ npm pack --dry-run  # 确认发布集文件清单（prepack 会自动跑上面�
 
 ```bash
 git add -A
-git commit -m "release: v0.1.1"
+git commit -m "release: v0.24.1"
 git rev-parse HEAD          # 记下这个 40 位 SHA，下一步要用
 git push origin main
 ```
@@ -51,8 +51,8 @@ git push origin main
 这样 DSH 从索引安装 `git+https://github.com/waowoo/dsh-edu-workbench.git#<SHA_CODE>` 拿到的是纯插件代码，`index.json` 只是仓库里的索引文件，不会混进安装包。
 
 ```bash
-git tag -a v0.1.1 <SHA_CODE> -m "dsh-edu-workbench v0.1.1"
-git push origin v0.1.1
+git tag -a v0.24.1 <SHA_CODE> -m "dsh-edu-workbench v0.24.1"
+git push origin v0.24.1
 ```
 
 ## 4. 更新插件索引 `index.json`
@@ -74,7 +74,7 @@ git push origin v0.1.1
       "repository": { "url": "https://github.com/waowoo/dsh-edu-workbench" },
       "versions": [
         {
-          "version": "0.1.1",
+          "version": "0.24.1",
           "publishTimestamp": <Unix 秒，用 date +%s 取>,
           "source": {
             "type": "git",
@@ -83,7 +83,7 @@ git push origin v0.1.1
           },
           "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0-0" }
         },
-        { "version": "0.1.0", "publishTimestamp": ..., "source": { ... }, "engines": { ... } }
+        { "version": "0.24.0", "publishTimestamp": ..., "source": { ... }, "engines": { ... } }
       ]
     }
   ]
@@ -121,7 +121,7 @@ dsh --profile releasecheck        # 重启后侧栏出现「教学工作台」�
 dsh plugin --profile releasecheck remove dsh-edu-workbench
 ```
 
-同时把索引 URL 加到「发现」，确认卡片显示「已安装 / 有新版本」、版本列表能列出 v0.1.0 与本版。
+同时把索引 URL 加到「发现」，确认卡片显示「已安装 / 有新版本」、版本列表能列出 v0.24.0 与本版。
 
 要点：`/edu-workbench/api/meta` 返回的 `version` 应等于新版本号；面板不白屏；技能列表里能看到 10 个教学技能。
 
